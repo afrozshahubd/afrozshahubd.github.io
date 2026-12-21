@@ -12,6 +12,6 @@ A custom domain requires separate registration (usually paid). The default hosti
 
 ## Credits and sources
 
-Historical Wasatch Fault illustration by G. K. Gilbert (1890), modified by USGS, public domain: https://www.usgs.gov/media/images/wasatch-fault-how-big-how-frequent-eq-1
+Homepage mountain landscape photograph © Afroz Ahmad Shah, supplied by the photographer.
 
-Normal-fault teaching diagram: original visual prepared for Earth Sciences with Shah, not to scale. The photo and personal contact details are intentionally not included; institutional email and research links come from public university and scholarly pages. The content is a curated starting point; check before public release and update as appropriate.
+Normal-fault teaching diagram: original visual prepared for Earth Sciences with Shah, not to scale. Private personal contact details are intentionally not included; institutional email and research links come from public university and scholarly pages. The content is a curated starting point; check before public release and update as appropriate.
