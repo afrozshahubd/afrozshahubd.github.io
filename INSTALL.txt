@@ -1,0 +1,20 @@
+QUAKEWISE — EARTH SCIENCES WITH SHAH
+Website update package • 22 December 2026
+
+Playable prototype: earthquake-game.html (fully self-contained; no server or external JavaScript)
+Replacement navigation script: script.js (the existing archive filter is preserved; adds Earthquake Game to main navigation)
+
+TO PREVIEW
+Open earthquake-game.html in Chrome, Firefox, Edge or another modern browser. No installation/account is necessary. Browser-local progress can be reset in the game.
+
+TO PUBLISH ON YOUR EXISTING GITHUB PAGES WEBSITE
+1. Extract the ZIP file.
+2. Open https://github.com/afrozshahubd/afrozshahubd.github.io
+3. Select Add file > Upload files.
+4. Upload earthquake-game.html and script.js to the MAIN branch root (next to index.html). Do NOT upload the ZIP itself, INSTALL.txt, or delete any existing website files. Replacing script.js is intentional: it preserves the existing archive filter while adding the new navigation tab.
+5. Commit changes. After GitHub Pages finishes deploying, refresh https://afrozshahubd.github.io/ and select Earthquake Game.
+6. The new game path will be https://afrozshahubd.github.io/earthquake-game.html (only after successful deployment).
+
+Verification before public release: review the game content and scientific sources, test at least one full playthrough on desktop and mobile, and verify the website's existing research archive search/filter and navigation.
+
+All game locations and numeric impact indices are fictional. No event prediction or actual building assessment is made. Real-life guidance in the game is linked to USGS, UNDRR, FEMA, NOAA, CDC, Ready.gov and Earthquake Country Alliance sources. Local authorities should always guide an actual response.
