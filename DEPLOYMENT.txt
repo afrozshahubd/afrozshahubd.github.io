@@ -1,0 +1,61 @@
+AFROZ AHMAD SHAH — ACADEMIC WEBSITE REDESIGN
+25 December 2026
+
+This is a ready-to-upload static GitHub Pages release based on the public
+repository's main branch (commit eab2d4b2e815aedbf13cbbe1d21db99d39ba3220).
+It retains the original content and links, photograph, teaching schematic,
+archive filter/search script and unchanged FAULTVERSE game file.
+
+PREVIEW
+Extract this ZIP completely and open index.html. All academic pages and
+locally bundled graphics can be opened locally. External publication links
+require internet connectivity.
+
+DEPLOYMENT
+1. Sign in to GitHub and open:
+   https://github.com/afrozshahubd/afrozshahubd.github.io
+2. Verify main is still the intended branch. If the repository has changed
+   since 22 December, compare the changed files first. Do not overwrite a
+   newer version of the game or any other edits.
+3. Select Add file > Upload files. Upload these files from the extracted ZIP:
+   index.html, contact.html, research.html, publications.html, teaching.html,
+   media.html, contributions.html, styles.css and the entire assets folder.
+   Preserve the folder structure. No need to replace script.js or
+   earthquake-game.html; both are included unchanged for offline preview.
+4. Commit changes to main (or use a separate branch and review a pull request).
+   Suggested message: "Refine academic website and add scientific contributions".
+5. Keep GitHub Pages configured exactly as it is: existing main branch/root.
+   Check repository Actions for successful deployment, then reload:
+   https://afrozshahubd.github.io/
+6. Open Scientific Contributions, Publications, Teaching and FAULTVERSE.
+   Check the homepage at phone and desktop widths.
+
+REVIEW NOTES
+- The new scientific interpretations are concise summaries of cited papers,
+  not claims of sole discovery or universal acceptance. Author review welcomed.
+- Existing website text, paper titles, archive entries and links have been
+  preserved. The homepage navigation is now static, including FAULTVERSE.
+- Existing image bytes are unchanged. The added paper figure is Shah et al.
+  (2020), Figure 13, Frontiers in Earth Science, DOI 10.3389/feart.2020.569771,
+  Creative Commons Attribution licence (CC BY 4.0).
+- Design: warm ivory, Oxford green, restrained gold accents, serif headings,
+  modern system sans-serif body. No remote font dependencies or new service.
+- Design benchmarks: John Cochrane (organisation of research and public writing),
+  Melanie Mitchell (clear scholarly identity and publication-oriented structure).
+- Static validation: original link sets, original article records, local file
+  references, exact image preservation and game checksum passed. Responsive
+  breakpoints are implemented. A full interactive desktop/mobile browser test
+  could not be performed because the local browser executable was unavailable.
+- GitHub authentication was not available in the session; deployment has not
+  been performed. No change was made to the existing repository.
+
+FIELDWORK PHOTOGRAPHS
+- Two original photos are now included under Teaching > Fieldwork & Teaching,
+  linked from the homepage.
+- To add more photographs later, copy each file into assets/ and duplicate
+  one <figure class="field-photo"> block within the field-gallery section of
+  teaching.html. Update both links, image dimensions, descriptive alt text,
+  and the caption. Provide the location/date if confirmed. No CSS changes
+  are needed.
+- These photos are kept at their original resolution and are not cropped.
+  Please confirm everyone pictured is comfortable with public website use.
