@@ -22,3 +22,14 @@ a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px;ove
 .field-photo img{width:100%;height:auto;max-height:540px;object-fit:contain;background:var(--white)}
 .field-photo figcaption{font:italic 13px/1.6 var(--sans);color:var(--muted);margin:10px 0 0}
 @media(max-width:700px){.field-gallery{grid-template-columns:minmax(0,1fr);gap:26px}.field-photo img{max-height:none}}
+
+/* Editorial service and student directory. */
+.service-list{margin:18px 0 20px}
+.service-list dt{font:600 13px/1.5 var(--sans);color:var(--green);margin:15px 0 6px}
+.service-list dd{margin:0 0 6px;font-size:15px;line-height:1.6}
+.student-empty{color:var(--muted);font-style:italic}
+.student-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.student-profile{padding:19px 0;border-top:1px solid var(--fine);min-width:0}
+.student-profile h3{margin:0 0 6px}
+.student-profile p{margin:0 0 8px}
+@media(max-width:700px){.student-grid{grid-template-columns:1fr;gap:12px}}

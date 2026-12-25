@@ -1,0 +1,21 @@
+STUDENTS PAGE — EASY UPDATES
+
+1. In the GitHub repository, open students.html and click the pencil icon.
+2. Locate the ACTIVE STUDENTS or GRADUATED STUDENTS comment. Copy its
+   example <article class="student-profile"> ... </article> block outside
+   the HTML comment, inside the corresponding student-grid div.
+3. Replace the example details with the student's name, degree, research
+   topic, year, and (for graduates) professional role where appropriate.
+   Delete the empty-state paragraph when the first real profile is added.
+4. Commit changes. The same responsive style applies to new entries.
+5. To move a student to Graduated Students, move their article block into
+   that section and update the degree and graduation details.
+
+Only publish student details and portraits with permission. No private
+email addresses have been included.
+
+DEPLOYMENT: upload the files in this ZIP directly to the repository root.
+All images are already available at the root. Do not upload them again.
+The current FAULTVERSE game file is not part of this patch.
+The new stylesheet and image links have a version query to bypass stale
+browser caches. Hard-refresh the published website after deployment.
