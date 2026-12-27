@@ -26,3 +26,26 @@
 @media(max-width:850px){.home-concepts{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 @media(max-width:580px){.home-concepts,.people-summary{grid-template-columns:1fr;gap:20px}.people-summary>div{border-left:0;border-top:1px solid var(--fine);padding:16px 0 0}.evidence-list{grid-template-columns:1fr;gap:4px}.evidence-list dd{margin-bottom:12px}.cv-timeline{grid-template-columns:1fr;gap:6px}.cv-timeline dd{margin-bottom:12px}}
 @media print{.cv-sheet{max-width:none}.cv-head{padding:15px 0}.cv-section{break-inside:auto;padding:14px 0}.cv-timeline dd,.cv-timeline dt{break-inside:avoid}.cv-head h1{font-size:28pt}.cv-sheet h2{font-size:17pt}.cv-head .lede{font-size:12pt}.cv-sheet p,.cv-sheet li,.cv-timeline dd{font-size:10.5pt}.print-cv,.nav,.mast,.footer{display:none!important}}
+
+
+/* Published research plates: preserve original proportions and legibility. */
+.publication-plate{margin:28px 0 12px;max-width:920px;min-width:0}
+.publication-plate--tall{max-width:760px}
+.plate-image{display:block;background:#fff;border:1px solid var(--fine);padding:9px;box-sizing:border-box}
+.plate-image img{display:block;width:100%;height:auto;max-width:100%;max-height:none;border:0;object-fit:contain}
+.plate-image:focus-visible,.plate-disclosure summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.publication-plate figcaption{color:var(--muted);font-size:.88rem;line-height:1.65;padding:14px 0 2px;max-width:85ch}
+.publication-plate figcaption strong{font-weight:650;color:var(--green)}
+.plate-source{display:block;font-size:.81rem;line-height:1.6;margin-top:7px;overflow-wrap:anywhere}
+.plate-full{display:inline-block;margin-top:7px;font-size:.82rem;color:var(--green)}
+.plate-disclosure{max-width:920px;border-block:1px solid var(--fine);margin:20px 0 8px}
+.plate-disclosure summary{cursor:pointer;color:var(--green);font-weight:600;font-size:.9rem;line-height:1.5;padding:15px 6px;list-style-position:inside}
+.plate-disclosure summary:hover{text-decoration:underline}
+.plate-disclosure-content{padding:0 0 16px}
+.plate-disclosure-content .publication-plate{margin:20px 0 30px}
+.plate-disclosure-content .publication-plate:last-child{margin-bottom:0}
+.plate-disclosure-content .publication-plate+.publication-plate{border-top:1px solid var(--fine);padding-top:28px}
+.figure-related-link,.plates-note{font-size:.86rem;color:var(--muted);line-height:1.65;max-width:90ch}
+.figure-related-link{margin-top:20px}.plates-note{margin:24px 0 0}
+@media(max-width:580px){.publication-plate{margin:22px 0 14px}.plate-image{padding:3px}.publication-plate figcaption{font-size:.87rem}.plate-disclosure summary{padding:12px 2px}.plate-source{font-size:.8rem}}
+@media print{.publication-plate{break-inside:avoid}.plate-image{padding:2px}.plate-full{display:none}}
